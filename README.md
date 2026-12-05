@@ -1,7 +1,7 @@
 # sharechat-recsys-solution
 Solution Methodology: Row-Independent Multimodal Ensemble for ShareChat Video Watch Prediction
 
- Problem Formulation & Strict Serving-Time Compliance
+ ### 1. Problem Formulation & Strict Serving-Time Compliance
 
 The objective is to predict binary video watch probability (`watched`, positive rate `4.98%`) evaluated by global **ROC-AUC** across a 78-hour future test horizon (`1,037,090` rows) given a 72-hour training history (`1,537,638` rows, `624` columns).
 
